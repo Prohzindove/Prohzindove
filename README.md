@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Prohzindove/Prohzindove/main/assets/connected-nodes.svg" alt="Animated network of connected data nodes" width="100%" />
 
-<!--
-**Prohzindove/Prohzindove** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h1>Welcome to my GitHub!</h1>
+  <p><strong>I'm a data analyst turning data into clear, practical insights.</strong></p>
+  <p>Explore my work in analytics, reporting, and data storytelling.</p>
+</div>
 
-Here are some ideas to get you started:
+### What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`SQL` · `Python` · `Databricks` · `Looker Studio` · `Google Sheets`
+
+### Featured projects
+
+- [Retail analytics case study](https://github.com/Prohzindove/DATA-ANALYST-CASE-STUDY) — sales, loyalty, and campaign performance.
+- [Shopper data analysis](https://github.com/Prohzindove/SHOPPERS-DATA-ANALYSIS) — customer and online-store performance insights.
+- [Bright Coffee Shop analysis](https://github.com/Prohzindove/BRIGHTCOFFEE-SHOP) — sales trends across three branches.
+
+<div align="center">
+  <sub>Thanks for stopping by — feel free to explore my repositories.</sub>
+</div>
