@@ -8,13 +8,13 @@
 
 ### What I work with
 
-`SQL` · `Python` · `Databricks` · `Looker Studio` · `Google Sheets`
+`SQL` · `Python` · `Databricks` · `Looker Studio` · `PowerBI` . `Google Sheets`
 
 ### Featured projects
 
-- [Retail analytics case study](https://github.com/Prohzindove/DATA-ANALYST-CASE-STUDY) — sales, loyalty, and campaign performance.
-- [Shopper data analysis](https://github.com/Prohzindove/SHOPPERS-DATA-ANALYSIS) — customer and online-store performance insights.
-- [Bright Coffee Shop analysis](https://github.com/Prohzindove/BRIGHTCOFFEE-SHOP) — sales trends across three branches.
+- [Retail analytics case study](https://github.com/Prohzindove/DATA-ANALYST-CASE-STUDY) - sales, loyalty, and campaign performance.
+- [Shopper data analysis](https://github.com/Prohzindove/SHOPPERS-DATA-ANALYSIS) - customer and online-store performance insights.
+- [Bright Coffee Shop analysis](https://github.com/Prohzindove/BRIGHTCOFFEE-SHOP) - sales trends across three branches.
 
 <div align="center">
   <sub>Thanks for stopping by — feel free to explore my repositories.</sub>
